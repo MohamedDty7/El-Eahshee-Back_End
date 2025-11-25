@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="El-Eafshee-Domin-layer/El-Eafshee-Domin-layer.csproj" />
+  <Project Path="EL-Eafshee_Applaction-Layer/EL-Eafshee_Applaction-Layer.csproj" Id="0f6b8408-2dd4-42a9-ba5a-aa16af86168c" />
+  <Project Path="El-Eahshee/El-Eahshee.csproj" />
+  <Project Path="Infrasturcture_layer-El-Eafshaa/Infrasturcture_layer-El-Eafshaa.csproj" Id="3edb7501-7dd8-48c3-84c8-dac931c9735e" />
+</Solution>

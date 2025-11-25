@@ -1,0 +1,6 @@
+@El_Eahshee_HostAddress = http://localhost:5001
+
+GET {{El_Eahshee_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

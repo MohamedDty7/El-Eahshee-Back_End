@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>El_Eahshee</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\El-Eafshee-Domin-layer\El-Eafshee-Domin-layer.csproj" />
+    <ProjectReference Include="..\EL-Eafshee_Applaction-Layer\EL-Eafshee_Applaction-Layer.csproj" />
+    <ProjectReference Include="..\Infrasturcture_layer-El-Eafshaa\Infrasturcture_layer-El-Eafshaa.csproj" />
+  </ItemGroup>
+
+</Project>
